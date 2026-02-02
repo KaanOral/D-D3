@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D&D</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="app3.js" defer></script>
+</head>
+<body>
+<section class="home" >
+    <div class="home__container">
+        <h1 class="home__title">Create your D&D Character</h1>
+
+        <div class="loading"></div>
+       
+
+        <div class="character__img"> 
+           
+        </div>
+
+    <p class="race__label" >Select your characters race:</p> 
+<form class="race">
+<div class="race__container">
+    <label class="race__input" for="highElf" >
+     <input class="highElf "  type="radio" name="race" value="high-elf"> High-Elf
+    </label><br>
+    <label  class="race__input" for="" >
+        <input class="rockGnome  "  type="radio" name="race" value="rock-gnome"> Rock-Gnome
+    </label><br>
+    <label  class="race__input" for="" >
+        <input class="hillDwarf  "  type="radio" name="race" value="hill-dwarf"> Hill-Dwarf
+    </label><br>
+    <label  class="race__input" for="" >
+        <input class="lightfootHalfling  "  type="radio" name="race" value="lightfoot-halfling"> Lightfoot-Halfling
+    </label><br>
+</div>
+
+<div class="button__container">
+  <button  class="race__submit--btn  " type="submit">Submit</button>
+</div>
+</form>
+<div class="race__descriptions"></div>
+
+</div>
+
+</section>
+
+<section id="class">
+
+    <div class="class">
+        <h1 class="class__title">Choose Your class!</h1>
+
+        <div class="class"></div>
+<p class="class__label">Select your class!:</p>
+
+<div class="class__container">
+    <label class="class__input" for="highElf" >
+     <input class="highElf"  type="radio" name="class" value="high-elf"> High-Elf
+    </label><br>
+    <label  class="class__input" for="rockGnome" >
+        <input class="rockGnome"  type="radio" name="class" value="rock-gnome"> Rock-Gnome
+    </label><br>
+    <label  class="class__input" for="hillDwarf" >
+        <input class="hillDwarf"  type="radio" name="class" value="hill-dwarf"> Hill-Dwarf
+    </label><br>
+    <label  class="class__input" for="lightfootHalfling" >
+        <input class="lightfootHalfling"  type="radio" name="class" value="lightfoot-halfling"> Lightfoot-Halfling
+    </label><br>
+</div>
+<div class="button__container">
+  <button onclick="classSearch()" class="class__submit--btn" type="submit">Submit</button>
+</div>
+
+
+    </div>
+
+
+
+</section>
+
+
+    
+</body>
+</html>

@@ -1,0 +1,120 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Amarna:ital,wght@0,100..700;1,100..700&family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Fuzzy+Bubbles:wght@400;700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/*font-family: "Fuzzy Bubbles", sans-serif;*/
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+ font-family: "Comic Neue", sans-serif;
+}
+
+p{
+    font-family: "Fuzzy Bubbles", sans-serif;
+}
+
+ul{
+    list-style: none;
+}
+
+a{text-decoration: none; }
+
+.loading{
+    position: absolute;
+    font-size: 36px;
+    font-weight: 800px;
+    top: 250px;
+    left: 300px;
+  
+}
+
+button, input{
+    cursor: pointer;
+}
+
+
+/* RACE PAGE */
+
+.character{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-block: 24px;
+}
+
+.character__empty--spot{
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.home__title{
+    font-size: 36px;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    margin-top: 24px;
+    text-shadow: 2px 2px 6px grey;
+    font-weight: 700px;
+}
+
+.race__label{
+    margin-block: 32px;
+    font-size: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: underline;
+}
+
+.race__input{
+    margin-inline: 12px;
+
+}
+.race__container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-block: 12px;
+    font-size: 24px;
+    flex-wrap: wrap;
+}
+
+.race__descriptions{
+    border: 2px solid black;
+    border-radius: 5px;
+    font-size: 12px;
+    background-image: url(./assets/wood__background.jpg);
+    background-position: center;
+    background-size: cover;
+    width: 100vw;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+    margin-block: 12px;
+    color: aliceblue;
+    text-shadow: 2px 2px 8px black;
+ }
+
+ .race__submit--btn{
+    padding:  8px 18px;
+    border: 2px solid black;
+    border-radius: 5px;
+    background-color: rgb(8, 197, 58);
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+ }
+
+ .button__container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 24px;
+ }
